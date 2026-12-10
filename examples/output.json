@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "review-due": 1
+  },
+  "records": [
+    {
+      "id": "r1",
+      "review_date": "2026-01-11",
+      "status": "review-due"
+    }
+  ]
+}

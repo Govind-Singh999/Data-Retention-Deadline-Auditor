@@ -1,0 +1,29 @@
+Python 3.13.5
+test_bad_schema (test_main.Tests.test_bad_schema) ... ok
+test_cli (test_main.Tests.test_cli) ... ok
+test_cli_invalid (test_main.Tests.test_cli_invalid) ... ok
+test_invalid_0 (test_main.Tests.test_invalid_0) ... ok
+test_invalid_1 (test_main.Tests.test_invalid_1) ... ok
+test_invalid_2 (test_main.Tests.test_invalid_2) ... ok
+test_valid_0 (test_main.Tests.test_valid_0) ... ok
+test_valid_1 (test_main.Tests.test_valid_1) ... ok
+test_valid_2 (test_main.Tests.test_valid_2) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.810s
+
+OK
+
+CLI example exit 0; output matched expected JSON.
+{
+  "counts": {
+    "review-due": 1
+  },
+  "records": [
+    {
+      "id": "r1",
+      "review_date": "2026-01-11",
+      "status": "review-due"
+    }
+  ]
+}
